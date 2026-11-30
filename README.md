@@ -74,7 +74,6 @@ mobile app project built with Kotlin, Jetpack Compose and MVVM.
 
 ## links
 
-- blog: [Isa’s blog](https://belaaisa.blogspot.com/)
 - github: [@IsabelaAmoriim](https://github.com/IsabelaAmoriim)
 
 ---
