@@ -1,85 +1,107 @@
+
 <div align="center">
 
-# isabela amorim ♡
+<sub>✳ YOU HAVE REACHED ISABELA'S CORNER OF THE INTERNET ✳</sub>
 
-*systems information student @ UFU*  
-*interested in ai, data, cloud, cybersecurity and research*
+# isabela amorim
 
-`welcome to my little corner of github`
+*information systems student, sometimes a researcher, always curious.*
+
+[home](https://github.com/IsabelaAmoriim) ·
+[projects](#the-archive) ·
+[my blog](https://belaaisa.blogspot.com/)
+
+<sub>♡ best viewed with a little curiosity ♡</sub>
 
 </div>
 
 ---
 
-## about me
+### dear visitor,
 
-oi! eu sou a Isabela — estudante de Sistemas de Informação na UFU.  
-gosto de tecnologia, pesquisa, projetos com propósito e coisas que misturam lógica, criatividade e cuidado.
+I'm Isabela, an Information Systems undergraduate at the
+Federal University of Uberlândia, Brazil.
 
-atualmente, tenho me interessado principalmente por:
+I spend a lot of time trying to understand how things work —
+sometimes through code, sometimes through research, and
+sometimes by taking something apart and rebuilding it
+just because I think it could be better.
 
-- inteligência artificial
-- ciência de dados
-- machine learning
-- cloud
-- cybersecurity
-- pesquisa acadêmica
+Lately, I've been especially interested in artificial
+intelligence, data science and the study of brain signals.
 
-também gosto de construir projetos que tenham identidade visual, personalidade e um toque mais humano.
+Outside of that, I have a soft spot for old websites,
+personal blogs, forgotten corners of the internet,
+and anything that feels like someone actually made it.
 
----
+<br>
 
-## currently exploring
+### the archive
 
-- classification and machine learning experiments  
-- academic projects in computer science  
-- mobile development with kotlin  
-- graph algorithms and data structures  
-- ways to make tech look a little prettier and more personal
+*some things I've worked on, in no particular order.*
 
----
+**01 / yeast & machine learning**  
+A comparative study of supervised classification algorithms.
+KNN, Random Forest, SVM, Decision Trees, and a lot of evaluation.
 
-## featured projects
+↳ [open project](https://github.com/IsabelaAmoriim/supervised-learning-classification)
 
-### supervised learning classification
-machine learning project with experiments using different classifiers, hyperparameter tuning and model evaluation.
+**02 / a little help for exchange students**  
+A software project designed to organize information for
+students preparing for academic exchanges.
 
-[repository link](https://github.com/IsabelaAmoriim/supervised-learning-classification)
+↳ [open project](https://github.com/IsabelaAmoriim/sistema-apoio-intercambistas)
 
-### sistema apoio intercambistas
-a system designed to support exchange students.
+**03 / finding the shortest way home**  
+Graphs, binary search trees, Dijkstra and Prim,
+developed for a Data Structures course.
 
-[repository link](https://github.com/IsabelaAmoriim/sistema-apoio-intercambistas)
+↳ [open project](https://github.com/IsabelaAmoriim/ed2-grafos-abb-2025-2)
 
-### grafos, árvores e rotas
-project involving graph algorithms, shortest paths and tree structures.
+**04 / an album of little things**  
+An Android sticker album built with Kotlin and Jetpack Compose.
 
-[repository link](https://github.com/IsabelaAmoriim/ed2-grafos-abb-2025-2)
+↳ [open project](https://github.com/IsabelaAmoriim/album-figurinhas-pdm)
 
-### álbum de figurinhas
-mobile app project built with Kotlin, Jetpack Compose and MVVM.
+<br>
 
-[repository link](https://github.com/IsabelaAmoriim/album-figurinhas-pdm)
+### notes from my desk
 
----
+`currently studying`  information systems @ UFU
 
-## a few things about me
+`research interests`  AI, machine learning, EEG, data science
 
-- i like projects that are both useful and visually thoughtful
-- i care a lot about learning deeply, not just finishing tasks
-- i’m especially interested in research and international opportunities
-- i love giving personal identity to the things i build
+`also curious about`  cloud computing, cybersecurity, web development
 
----
+`languages & tools`  Python, Kotlin, Java, Git
 
-## links
+<br>
 
-- github: [@IsabelaAmoriim](https://github.com/IsabelaAmoriim)
+<details>
+<summary><b>some non-technical things, because there's more to life than code</b></summary>
+
+<br>
+
+I like books, films, music, traveling, and collecting little
+pieces of the internet that remind me of another time.
+
+I also keep a personal blog, mostly because I miss the days
+when everyone had their own strange, colorful little website.
+
+You can visit it here:
+
+**[Isa's Blog ♡](https://belaaisa.blogspot.com/)**
+
+</details>
 
 ---
 
 <div align="center">
 
-### thanks for visiting ♡
+<sub>you've reached the end of the page.</sub>
+
+*thanks for stopping by.*
+
+♡ 
 
 </div>
