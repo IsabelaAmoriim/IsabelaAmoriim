@@ -153,18 +153,6 @@ I'm particularly curious about the application of machine learning, signal proce
 
 <br>
 
-<details>
-<summary><b>✳ A little more about me</b></summary>
-
-<br>
-
-I enjoy discovering how different areas of knowledge connect.
-
-I'm interested in research, international academic experiences and learning from people with different backgrounds.
-
-Outside computing, I like literature, films, music, traveling and finding new subjects to be curious about.
-
-</details>
 
 ---
 
